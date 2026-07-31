@@ -80,10 +80,8 @@ const char* password = "YOUR_WIFI_PASSWORD";
 1. Once the ESP32 connects to your Wi-Fi, look at the **Serial Monitor** log. It will output a URL similar to:
 ```text
 WiFi Connected.
-Chat link: [http://192.168.1.50](http://192.168.1.50)
-
+Chat link: http://192.168.1.50
 ```
-
 
 2. Copy that IP link (`http://192.168.1.XX`) and share it with anyone in your house or office **connected to that exact same Wi-Fi network**.
 3. Open the link on any desktop browser or mobile phone.
@@ -96,7 +94,3 @@ Chat link: [http://192.168.1.50](http://192.168.1.50)
 
 * **Local Scope Only:** This application operates within the local subnet of your router. It **will not work** if you try to open it using mobile cellular data (4G/5G) or from a different network/house.
 * **Resource Constraints:** The ESP32 is a microcontroller with limited RAM. The code includes a `ws.cleanupClients()` call in the main loop to drop inactive connections and preserve stability, but it is built for small groups (typically up to 5-10 concurrent clients).
-
-```
-
-```
